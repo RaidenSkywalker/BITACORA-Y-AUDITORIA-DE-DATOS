@@ -1,0 +1,1 @@
+print(db.adminCommand({ getLog: "global" }).log.join("\n"))
