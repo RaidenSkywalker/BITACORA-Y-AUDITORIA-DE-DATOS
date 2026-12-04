@@ -1,0 +1,23 @@
+﻿2026-11-30 01:27:25.378 UTC [1] user= db= app= client= LOG:  starting PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-11-30 01:27:25.378 UTC [1] user= db= app= client= LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-11-30 01:27:25.378 UTC [1] user= db= app= client= LOG:  listening on IPv6 address "::", port 5432
+2026-11-30 01:27:25.393 UTC [1] user= db= app= client= LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-11-30 01:27:25.412 UTC [30] user= db= app= client= LOG:  database system was interrupted; last known up at 2026-11-29 08:23:32 UTC
+2026-11-30 01:27:27.269 UTC [30] user= db= app= client= LOG:  database system was not properly shut down; automatic recovery in progress
+2026-11-30 01:27:27.275 UTC [30] user= db= app= client= LOG:  redo starts at 0/19EE0E0
+2026-11-30 01:27:27.275 UTC [30] user= db= app= client= LOG:  invalid record length at 0/19EE1C8: expected at least 24, got 0
+2026-11-30 01:27:27.275 UTC [30] user= db= app= client= LOG:  redo done at 0/19EE190 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-11-30 01:27:27.283 UTC [28] user= db= app= client= LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-11-30 01:27:27.336 UTC [28] user= db= app= client= LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.004 s, total=0.056 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/19EE1C8, redo lsn=0/19EE1C8
+2026-11-30 01:27:27.344 UTC [1] user= db= app= client= LOG:  database system is ready to accept connections
+2026-11-29 20:56:01.031 UTC [40] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-29 20:56:01.037 UTC [40] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-29 21:01:11.188 UTC [40] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:05:10.157 user=postgres database=comercial host=[local]
+2026-11-30 00:26:58.391 UTC [1] user= db= app= client= LOG:  received fast shutdown request
+2026-11-30 00:26:58.397 UTC [1] user= db= app= client= LOG:  aborting any active transactions
+2026-11-30 00:26:58.400 UTC [1] user= db= app= client= LOG:  background worker "logical replication launcher" (PID 33) exited with exit code 1
+2026-11-30 00:26:58.403 UTC [28] user= db= app= client= LOG:  shutting down
+2026-11-30 00:26:58.408 UTC [28] user= db= app= client= LOG:  checkpoint starting: shutdown immediate
+2026-11-30 00:26:58.430 UTC [28] user= db= app= client= LOG:  checkpoint complete: wrote 0 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.005 s, sync=0.001 s, total=0.027 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=0 kB; lsn=0/19EE278, redo lsn=0/19EE278
+2026-11-30 00:26:58.436 UTC [1] user= db= app= client= LOG:  database system is shut down
+

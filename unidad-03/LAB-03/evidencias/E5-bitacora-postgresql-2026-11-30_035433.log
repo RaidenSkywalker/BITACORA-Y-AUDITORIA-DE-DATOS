@@ -1,0 +1,18 @@
+﻿2026-11-30 03:54:33.472 UTC [1] user= db= app= client= LOG:  starting PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-11-30 03:54:33.473 UTC [1] user= db= app= client= LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-11-30 03:54:33.473 UTC [1] user= db= app= client= LOG:  listening on IPv6 address "::", port 5432
+2026-11-30 03:54:33.482 UTC [1] user= db= app= client= LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-11-30 03:54:33.506 UTC [30] user= db= app= client= LOG:  database system was shut down at 2026-11-30 00:26:58 UTC
+2026-11-30 03:54:33.536 UTC [1] user= db= app= client= LOG:  database system is ready to accept connections
+2026-11-30 03:54:54.453 UTC [40] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-30 03:54:54.454 UTC [40] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-30 03:58:42.472 UTC [1] user= db= app= client= LOG:  received fast shutdown request
+2026-11-30 03:58:42.477 UTC [1] user= db= app= client= LOG:  aborting any active transactions
+2026-11-30 03:58:42.479 UTC [40] user=postgres db=comercial app=psql client=[local] FATAL:  terminating connection due to administrator command
+2026-11-30 03:58:42.479 UTC [40] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:03:48.025 user=postgres database=comercial host=[local]
+2026-11-30 03:58:42.480 UTC [1] user= db= app= client= LOG:  background worker "logical replication launcher" (PID 33) exited with exit code 1
+2026-11-30 03:58:42.481 UTC [28] user= db= app= client= LOG:  shutting down
+2026-11-30 03:58:42.486 UTC [28] user= db= app= client= LOG:  checkpoint starting: shutdown immediate
+2026-11-30 03:58:42.514 UTC [28] user= db= app= client= LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.008 s, sync=0.004 s, total=0.033 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/19EE328, redo lsn=0/19EE328
+2026-11-30 03:58:42.517 UTC [1] user= db= app= client= LOG:  database system is shut down
+

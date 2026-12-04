@@ -1,0 +1,182 @@
+﻿2026-11-29 05:10:38.427 UTC [1] LOG:  starting PostgreSQL 16.15 (Debian 16.15-1.pgdg13+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-11-29 05:10:38.428 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-11-29 05:10:38.428 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-11-29 05:10:38.437 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-11-29 05:10:38.445 UTC [29] LOG:  database system was shut down at 2026-11-29 05:10:37 UTC
+2026-11-29 05:10:38.453 UTC [1] LOG:  database system is ready to accept connections
+2026-11-29 05:15:38.416 UTC [27] LOG:  checkpoint starting: time
+2026-11-29 05:15:38.865 UTC [27] LOG:  checkpoint complete: wrote 7 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.409 s, sync=0.018 s, total=0.449 s; sync files=6, longest=0.008 s, average=0.003 s; distance=1 kB, estimate=1 kB; lsn=0/198BB20, redo lsn=0/198BAB0
+2026-11-29 05:20:38.876 UTC [27] LOG:  checkpoint starting: time
+2026-11-29 05:20:41.228 UTC [27] LOG:  checkpoint complete: wrote 24 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.316 s, sync=0.024 s, total=2.353 s; sync files=20, longest=0.008 s, average=0.002 s; distance=105 kB, estimate=105 kB; lsn=0/19A5F88, redo lsn=0/19A5F50
+2026-11-29 05:30:38.375 UTC [27] LOG:  checkpoint starting: time
+2026-11-29 05:30:38.505 UTC [27] LOG:  checkpoint complete: wrote 2 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.105 s, sync=0.012 s, total=0.130 s; sync files=2, longest=0.011 s, average=0.006 s; distance=1 kB, estimate=94 kB; lsn=0/19A6458, redo lsn=0/19A6420
+2026-11-29 05:40:23.176 UTC [1] LOG:  received SIGHUP, reloading configuration files
+2026-11-29 05:40:23.178 UTC [1] LOG:  parameter "log_connections" changed to "on"
+2026-11-29 05:40:23.178 UTC [1] LOG:  parameter "log_disconnections" changed to "on"
+2026-11-29 05:40:23.178 UTC [1] user= db= app= client= LOG:  parameter "log_line_prefix" changed to "%m [%p] user=%u db=%d app=%a client=%h "
+2026-11-29 05:40:23.178 UTC [1] user= db= app= client= LOG:  parameter "log_statement" changed to "ddl"
+2026-11-29 05:44:42.287 UTC [184] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-29 05:44:42.288 UTC [184] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-29 06:17:37.124 UTC [294] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60002
+2026-11-29 06:17:37.131 UTC [294] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "app_ventas"
+2026-11-29 06:17:37.131 UTC [294] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Connection matched file "/var/lib/postgresql/data/pg_hba.conf" line 119: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-29 06:18:09.732 UTC [303] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=42436
+2026-11-29 06:18:09.739 UTC [303] user=usuario_inexistente db=comercial app=[unknown] client=127.0.0.1 FATAL:  password authentication failed for user "usuario_inexistente"
+2026-11-29 06:18:09.739 UTC [303] user=usuario_inexistente db=comercial app=[unknown] client=127.0.0.1 DETAIL:  Role "usuario_inexistente" does not exist.
+	Connection matched file "/var/lib/postgresql/data/pg_hba.conf" line 119: "host    all             all             127.0.0.1/32            scram-sha-256"
+2026-11-29 06:18:33.084 UTC [311] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=41630
+2026-11-29 06:18:33.089 UTC [311] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 06:18:33.089 UTC [311] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-29 06:18:33.100 UTC [311] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.016 user=app_ventas database=comercial host=127.0.0.1 port=41630
+2026-11-29 06:26:01.241 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: REVOKE UPDATE ON clientes FROM soporte_ana;
+2026-11-29 06:26:10.281 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: GRANT UPDATE ON clientes TO app_ventas;
+2026-11-29 06:26:20.633 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: ALTER TABLE clientes ADD COLUMN segmento VARCHAR(20);
+2026-11-29 06:27:28.821 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE ROLE rol_temporal LOGIN PASSWORD '<REDACTED>';
+2026-11-29 06:27:38.474 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: DROP ROLE rol_temporal;
+2026-11-29 06:30:38.781 UTC [27] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-29 06:30:39.638 UTC [27] user= db= app= client= LOG:  checkpoint complete: wrote 9 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.822 s, sync=0.016 s, total=0.858 s; sync files=9, longest=0.008 s, average=0.002 s; distance=20 kB, estimate=87 kB; lsn=0/19AB718, redo lsn=0/19AB6E0
+2026-11-29 06:33:37.791 UTC [365] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=37826
+2026-11-29 06:33:37.796 UTC [365] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 06:33:37.797 UTC [365] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-29 06:33:37.801 UTC [365] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.010 user=app_ventas database=comercial host=127.0.0.1 port=37826
+2026-11-29 06:35:38.679 UTC [27] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-29 06:35:38.915 UTC [27] user= db= app= client= LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.203 s, sync=0.009 s, total=0.236 s; sync files=3, longest=0.006 s, average=0.003 s; distance=1 kB, estimate=78 kB; lsn=0/19ABC58, redo lsn=0/19ABC20
+2026-11-29 06:35:43.709 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: ALTER SYSTEM SET log_statement = 'mod';
+2026-11-29 06:35:58.172 UTC [1] user= db= app= client= LOG:  received SIGHUP, reloading configuration files
+2026-11-29 06:35:58.175 UTC [1] user= db= app= client= LOG:  parameter "log_statement" changed to "mod"
+2026-11-29 06:38:07.074 UTC [385] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=60682
+2026-11-29 06:38:07.078 UTC [385] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 06:38:07.078 UTC [385] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-29 06:38:07.079 UTC [385] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  statement: UPDATE clientes SET telefono = '6679990000' WHERE id = 3
+2026-11-29 06:38:07.082 UTC [385] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.008 user=app_ventas database=comercial host=127.0.0.1 port=60682
+2026-11-29 06:40:38.251 UTC [27] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-29 06:40:38.386 UTC [27] user= db= app= client= LOG:  checkpoint complete: wrote 2 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.108 s, sync=0.007 s, total=0.135 s; sync files=2, longest=0.005 s, average=0.004 s; distance=1 kB, estimate=71 kB; lsn=0/19AC240, redo lsn=0/19AC208
+2026-11-29 06:55:11.534 UTC [435] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=59178
+2026-11-29 06:55:11.538 UTC [435] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="soporte_ana" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 06:55:11.538 UTC [435] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=soporte_ana database=comercial application_name=psql
+2026-11-29 06:55:11.539 UTC [435] user=soporte_ana db=comercial app=psql client=127.0.0.1 LOG:  statement: DELETE FROM clientes WHERE id = 5
+2026-11-29 06:55:11.541 UTC [435] user=soporte_ana db=comercial app=psql client=127.0.0.1 ERROR:  permission denied for table clientes
+2026-11-29 06:55:11.541 UTC [435] user=soporte_ana db=comercial app=psql client=127.0.0.1 STATEMENT:  DELETE FROM clientes WHERE id = 5
+2026-11-29 06:55:11.542 UTC [435] user=soporte_ana db=comercial app=psql client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.008 user=soporte_ana database=comercial host=127.0.0.1 port=59178
+2026-11-29 06:56:32.525 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: DROP ROLE soporte_ana;
+2026-11-29 06:56:32.528 UTC [184] user=postgres db=comercial app=psql client=[local] ERROR:  role "soporte_ana" cannot be dropped because some objects depend on it
+2026-11-29 06:56:32.528 UTC [184] user=postgres db=comercial app=psql client=[local] DETAIL:  privileges for table clientes
+2026-11-29 06:56:32.528 UTC [184] user=postgres db=comercial app=psql client=[local] STATEMENT:  DROP ROLE soporte_ana;
+2026-11-29 07:05:04.283 UTC [471] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=57306
+2026-11-29 07:05:04.288 UTC [471] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="soporte_ana" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 07:05:04.288 UTC [471] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=soporte_ana database=comercial application_name=reporte-mensual
+2026-11-29 07:06:34.322 UTC [471] user=soporte_ana db=comercial app=reporte-mensual client=127.0.0.1 LOG:  disconnection: session time: 0:01:30.038 user=soporte_ana database=comercial host=127.0.0.1 port=57306
+2026-11-29 07:09:00.902 UTC [490] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=35790
+2026-11-29 07:09:00.906 UTC [490] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="soporte_ana" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 07:09:00.906 UTC [490] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=soporte_ana database=comercial application_name=reporte-mensual
+2026-11-29 07:09:27.552 UTC [492] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=47862
+2026-11-29 07:09:27.554 UTC [490] user=soporte_ana db=comercial app=reporte-mensual client=127.0.0.1 ERROR:  canceling statement due to user request
+2026-11-29 07:09:27.554 UTC [490] user=soporte_ana db=comercial app=reporte-mensual client=127.0.0.1 STATEMENT:  SELECT pg_sleep(90)
+2026-11-29 07:09:27.556 UTC [490] user=soporte_ana db=comercial app=reporte-mensual client=127.0.0.1 LOG:  disconnection: session time: 0:00:26.654 user=soporte_ana database=comercial host=127.0.0.1 port=35790
+2026-11-29 07:09:38.939 UTC [500] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=47500
+2026-11-29 07:09:38.944 UTC [500] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="soporte_ana" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 07:09:38.944 UTC [500] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=soporte_ana database=comercial application_name=reporte-mensual
+2026-11-29 07:11:08.975 UTC [500] user=soporte_ana db=comercial app=reporte-mensual client=127.0.0.1 LOG:  disconnection: session time: 0:01:30.036 user=soporte_ana database=comercial host=127.0.0.1 port=47500
+2026-11-29 07:19:33.068 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE SCHEMA auditoria;
+2026-11-29 07:19:52.478 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: REVOKE ALL ON SCHEMA auditoria FROM PUBLIC;
+2026-11-29 07:21:03.046 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE TABLE auditoria.cambios_clientes (
+	  id_evento BIGSERIAL PRIMARY KEY,
+	  momento TIMESTAMPTZ NOT NULL DEFAULT now(),
+	  usuario_sesion TEXT NOT NULL DEFAULT session_user,
+	  usuario_efectivo TEXT NOT NULL DEFAULT current_user,
+	  aplicacion TEXT DEFAULT current_setting('application_name'),
+	  ip_cliente INET DEFAULT inet_client_addr(),
+	  operacion TEXT NOT NULL,
+	  id_cliente BIGINT,
+	  valores_antes JSONB,
+	  valores_despues JSONB
+	);
+2026-11-29 07:23:31.184 UTC [27] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-29 07:23:36.304 UTC [27] user= db= app= client= LOG:  checkpoint complete: wrote 51 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=5.046 s, sync=0.035 s, total=5.120 s; sync files=42, longest=0.006 s, average=0.001 s; distance=180 kB, estimate=180 kB; lsn=0/19D95B8, redo lsn=0/19D9580
+2026-11-29 07:32:04.469 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE OR REPLACE FUNCTION auditoria.registrar_cambio_cliente()
+	RETURNS trigger
+	LANGUAGE plpgsql
+	SECURITY DEFINER
+	SET search_path = pg_catalog, public
+	AS $$
+	BEGIN
+	  IF TG_OP = 'INSERT' THEN
+	    INSERT INTO auditoria.cambios_clientes (operacion, id_cliente, valores_despues)
+	    VALUES (TG_OP, NEW.id, to_jsonb(NEW));
+	    RETURN NEW;
+	  ELSIF TG_OP = 'UPDATE' THEN
+	    INSERT INTO auditoria.cambios_clientes (operacion, id_cliente, valores_antes, valores_despues)
+	    VALUES (TG_OP, NEW.id, to_jsonb(OLD), to_jsonb(NEW));
+	    RETURN NEW;
+	  ELSIF TG_OP = 'DELETE' THEN
+	    INSERT INTO auditoria.cambios_clientes (operacion, id_cliente, valores_antes)
+	    VALUES (TG_OP, OLD.id, to_jsonb(OLD));
+	    RETURN OLD;
+	  END IF;
+	  RETURN NULL;
+	END;
+	$$;
+2026-11-29 07:33:13.673 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: REVOKE ALL ON FUNCTION auditoria.registrar_cambio_cliente() FROM PUBLIC;
+2026-11-29 07:33:29.065 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE TRIGGER trg_auditoria_clientes
+	AFTER INSERT OR UPDATE OR DELETE ON clientes
+	FOR EACH ROW EXECUTE FUNCTION auditoria.registrar_cambio_cliente();
+2026-11-29 07:33:31.451 UTC [27] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-29 07:33:33.401 UTC [27] user= db= app= client= LOG:  checkpoint complete: wrote 20 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.916 s, sync=0.014 s, total=1.950 s; sync files=14, longest=0.005 s, average=0.001 s; distance=66 kB, estimate=169 kB; lsn=0/19EA028, redo lsn=0/19E9FD8
+2026-11-29 07:37:41.992 UTC [591] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=53780
+2026-11-29 07:37:41.996 UTC [591] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 07:37:41.996 UTC [591] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-29 07:37:41.997 UTC [591] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  statement: UPDATE clientes SET rfc = 'GAMA780912ZZZ' WHERE id = 3
+2026-11-29 07:37:42.009 UTC [591] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.016 user=app_ventas database=comercial host=127.0.0.1 port=53780
+2026-11-29 07:37:48.611 UTC [598] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=42022
+2026-11-29 07:37:48.615 UTC [598] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 07:37:48.615 UTC [598] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=psql
+2026-11-29 07:37:48.616 UTC [598] user=app_ventas db=comercial app=psql client=127.0.0.1 ERROR:  permission denied for schema auditoria at character 15
+2026-11-29 07:37:48.616 UTC [598] user=app_ventas db=comercial app=psql client=127.0.0.1 STATEMENT:  SELECT * FROM auditoria.cambios_clientes
+2026-11-29 07:37:48.616 UTC [598] user=app_ventas db=comercial app=psql client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.005 user=app_ventas database=comercial host=127.0.0.1 port=42022
+2026-11-29 07:38:31.476 UTC [27] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-29 07:38:32.325 UTC [27] user= db= app= client= LOG:  checkpoint complete: wrote 9 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.808 s, sync=0.013 s, total=0.850 s; sync files=8, longest=0.006 s, average=0.002 s; distance=2 kB, estimate=152 kB; lsn=0/19EAA58, redo lsn=0/19EAA20
+2026-11-29 07:52:15.604 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: INSERT INTO clientes (nombre, correo, rfc, edad, ciudad, codigo_postal)
+	VALUES ('Pedro Ruiz', 'pedro.ruiz@example.test', 'RUPE950101AAA', 30, 'Guasave', '81000');
+2026-11-29 07:52:32.488 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: DELETE FROM clientes WHERE nombre = 'Pedro Ruiz';
+2026-11-29 07:53:31.550 UTC [27] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-29 07:53:32.194 UTC [27] user= db= app= client= LOG:  checkpoint complete: wrote 7 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.610 s, sync=0.014 s, total=0.644 s; sync files=7, longest=0.006 s, average=0.002 s; distance=3 kB, estimate=137 kB; lsn=0/19EB9B8, redo lsn=0/19EB980
+2026-11-29 08:11:16.212 UTC [706] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=37574
+2026-11-29 08:11:16.218 UTC [706] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="app_ventas" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 08:11:16.218 UTC [706] user=app_ventas db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=app_ventas database=comercial application_name=app-ventas-web
+2026-11-29 08:11:16.219 UTC [706] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  statement: DELETE FROM auditoria.cambios_clientes
+2026-11-29 08:11:16.219 UTC [706] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 ERROR:  permission denied for schema auditoria at character 13
+2026-11-29 08:11:16.219 UTC [706] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 STATEMENT:  DELETE FROM auditoria.cambios_clientes
+2026-11-29 08:11:16.220 UTC [706] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  statement: ALTER TABLE clientes DISABLE TRIGGER trg_auditoria_clientes
+2026-11-29 08:11:16.220 UTC [706] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 ERROR:  must be owner of table clientes
+2026-11-29 08:11:16.220 UTC [706] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 STATEMENT:  ALTER TABLE clientes DISABLE TRIGGER trg_auditoria_clientes
+2026-11-29 08:11:16.221 UTC [706] user=app_ventas db=comercial app=app-ventas-web client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.008 user=app_ventas database=comercial host=127.0.0.1 port=37574
+2026-11-29 08:14:07.196 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: ALTER TABLE clientes DISABLE TRIGGER trg_auditoria_clientes;
+2026-11-29 08:14:07.201 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: UPDATE clientes SET rfc = 'GAMA780912GHI' WHERE id = 3;
+2026-11-29 08:14:07.206 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: ALTER TABLE clientes ENABLE TRIGGER trg_auditoria_clientes;
+2026-11-29 08:18:31.496 UTC [27] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-29 08:18:31.727 UTC [27] user= db= app= client= LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.206 s, sync=0.006 s, total=0.232 s; sync files=3, longest=0.004 s, average=0.002 s; distance=2 kB, estimate=124 kB; lsn=0/19EC3B8, redo lsn=0/19EC380
+2026-11-29 08:20:34.560 UTC [741] user=[unknown] db=[unknown] app=[unknown] client=127.0.0.1 LOG:  connection received: host=127.0.0.1 port=48124
+2026-11-29 08:20:34.564 UTC [741] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authenticated: identity="soporte_ana" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:119)
+2026-11-29 08:20:34.564 UTC [741] user=soporte_ana db=comercial app=[unknown] client=127.0.0.1 LOG:  connection authorized: user=soporte_ana database=comercial application_name=psql
+2026-11-29 08:20:34.566 UTC [741] user=soporte_ana db=comercial app=psql client=127.0.0.1 LOG:  disconnection: session time: 0:00:00.006 user=soporte_ana database=comercial host=127.0.0.1 port=48124
+2026-11-29 08:21:20.710 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  statement: UPDATE clientes SET segmento = 'regular';
+2026-11-29 08:23:31.805 UTC [27] user= db= app= client= LOG:  checkpoint starting: time
+2026-11-29 08:23:32.246 UTC [27] user= db= app= client= LOG:  checkpoint complete: wrote 5 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.406 s, sync=0.016 s, total=0.442 s; sync files=5, longest=0.007 s, average=0.004 s; distance=7 kB, estimate=112 kB; lsn=0/19EE118, redo lsn=0/19EE0E0
+2026-11-29 08:23:35.295 UTC [184] user=postgres db=comercial app=psql client=[local] ERROR:  syntax error at or near "comercial" at character 1
+2026-11-29 08:23:35.295 UTC [184] user=postgres db=comercial app=psql client=[local] STATEMENT:  comercial=# SELECT count(*) AS lecturas_soporte FROM dba.bitacora
+	WHERE linea LIKE '%user=soporte_ana%SELECT nombre, rfc%';
+2026-11-29 08:37:47.163 UTC [184] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 2:53:04.875 user=postgres database=comercial host=[local]
+2026-11-29 08:37:55.856 UTC [800] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-29 08:37:55.856 UTC [800] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-29 08:37:55.859 UTC [800] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:00:00.003 user=postgres database=comercial host=[local]
+2026-11-29 08:48:13.301 UTC [838] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-29 08:48:13.302 UTC [838] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-29 09:04:45.861 UTC [838] user=postgres db=comercial app=psql client=[local] LOG:  disconnection: session time: 0:16:32.560 user=postgres database=comercial host=[local]
+2026-11-29 09:12:44.511 UTC [920] user=[unknown] db=[unknown] app=[unknown] client=[local] LOG:  connection received: host=[local]
+2026-11-29 09:12:44.512 UTC [920] user=postgres db=comercial app=[unknown] client=[local] LOG:  connection authorized: user=postgres database=comercial application_name=psql
+2026-11-29 09:13:16.090 UTC [920] user=postgres db=comercial app=psql client=[local] LOG:  statement: CREATE EXTENSION pgaudit;
+2026-11-29 09:13:16.093 UTC [920] user=postgres db=comercial app=psql client=[local] ERROR:  extension "pgaudit" is not available
+2026-11-29 09:13:16.093 UTC [920] user=postgres db=comercial app=psql client=[local] DETAIL:  Could not open extension control file "/usr/share/postgresql/16/extension/pgaudit.control": No such file or directory.
+2026-11-29 09:13:16.093 UTC [920] user=postgres db=comercial app=psql client=[local] HINT:  The extension must first be installed on the system where PostgreSQL is running.
+2026-11-29 09:13:16.093 UTC [920] user=postgres db=comercial app=psql client=[local] STATEMENT:  CREATE EXTENSION pgaudit;
+
