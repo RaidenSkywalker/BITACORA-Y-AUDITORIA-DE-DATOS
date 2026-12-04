@@ -43,7 +43,7 @@ FROM gobierno.solicitudes_cambio;
 SELECT f.name AS archivo, l.num AS linea,
        substr(l.linea, 1, 23) AS momento,
        substring(l.linea from 'user=([^ ]*)') AS usuario,
-       replace(substring(l.linea from 'statement: (.*)$'), 'Temporal_Practica_2026', '<REDACTED>') AS sentencia
+       regexp_replace(substring(l.linea from 'statement: (.*)$'), 'PASSWORD ''[^'']*''', 'PASSWORD ''<REDACTED>''', 'gi') AS sentencia
 FROM pg_ls_logdir() f
 CROSS JOIN LATERAL regexp_split_to_table(pg_read_file('log/' || f.name), E'\n') WITH ORDINALITY AS l(linea, num)
 WHERE l.linea ~ 'statement: (CREATE|ALTER|DROP|GRANT|REVOKE)'
