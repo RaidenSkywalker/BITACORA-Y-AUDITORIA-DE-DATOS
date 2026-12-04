@@ -1,0 +1,75 @@
+﻿[
+  {
+    "op": "query",
+    "ns": "comercial.clientes",
+    "command": {
+      "find": "clientes",
+      "filter": {
+        "ciudad": "Culiac├ín"
+      },
+      "projection": {
+        "nombre": 1,
+        "ciudad": 1
+      },
+      "lsid": {
+        "id": {
+          "$binary": {
+            "base64": "KSCS2kb+T+OQ4zoIcL6dHQ==",
+            "subType": "04"
+          }
+        }
+      },
+      "$db": "comercial"
+    },
+    "nreturned": 3,
+    "millis": 1,
+    "ts": {
+      "$date": "2026-11-30T01:00:36.875Z"
+    },
+    "client": "127.0.0.1",
+    "appName": "app-ventas-web",
+    "user": "app_ventas@comercial"
+  },
+  {
+    "op": "update",
+    "ns": "comercial.clientes",
+    "command": {
+      "q": {
+        "_id": 3
+      },
+      "u": {
+        "$set": {
+          "rfc": "GAMA780912XYZ"
+        }
+      },
+      "multi": false,
+      "upsert": false
+    },
+    "nModified": 1,
+    "millis": 1,
+    "ts": {
+      "$date": "2026-11-30T01:01:13.456Z"
+    },
+    "client": "127.0.0.1",
+    "appName": "app-ventas-web",
+    "user": "app_ventas@comercial"
+  },
+  {
+    "op": "remove",
+    "ns": "comercial.clientes",
+    "command": {
+      "q": {
+        "_id": 2
+      },
+      "limit": 1
+    },
+    "ndeleted": 1,
+    "millis": 0,
+    "ts": {
+      "$date": "2026-11-30T01:01:37.551Z"
+    },
+    "client": "127.0.0.1",
+    "appName": "app-ventas-web",
+    "user": "app_ventas@comercial"
+  }
+]
