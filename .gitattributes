@@ -1,1 +1,5 @@
 LAB-01/evidencias/bitacora-lab01.log -text
+
+# Evidencias con hash: conservar los bytes exactos
+unidad-03/LAB-02/evidencias/** -text
+unidad-03/LAB-03/evidencias/** -text
