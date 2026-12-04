@@ -1,0 +1,11 @@
+﻿columna,tipo,longitud,acepta_nulos,descripcion
+id,bigint,,NO,Identificador interno del cliente. Generado por el sistema.
+nombre,character varying,120,NO,Nombre completo. Dato personal identificador directo.
+correo,character varying,150,NO,Correo de contacto. Dato personal. Uso: notificaciones al cliente.
+telefono,character varying,20,YES,Telefono de contacto. Dato personal. Uso: contacto con el cliente y soporte.
+rfc,character varying,13,YES,RFC del cliente. Dato personal. Uso: facturacion. Cambios auditados en auditoria.cambios_clientes.
+edad,integer,,YES,Edad en anos cumplidos. Dato personal. Uso: analitica agregada.
+ciudad,character varying,80,YES,Ciudad de residencia. Dato personal (cuasi-identificador al combinarse con otros). Uso: analitica agregada y logistica.
+codigo_postal,character varying,10,YES,Codigo postal. Dato personal (cuasi-identificador al combinarse con otros). Uso: analitica agregada y envios.
+fecha_alta,date,,YES,Fecha y hora de alta del cliente. Generada por el sistema. Uso: calculo del periodo de retencion.
+segmento,character varying,20,YES,Segmento comercial del cliente. Columna agregada en el LAB-01. Uso: analitica comercial.
