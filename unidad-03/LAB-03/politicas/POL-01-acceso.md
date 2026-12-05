@@ -3,7 +3,7 @@
 **Estudiante:** Zamora Serrano Irvin Donovan<br> 
 **grupo 4-3**<br>  
 **Versión:** 1.0<br>
-**Fecha:** 2026-12-04
+**Fecha:** 29-11-2026
 
 **Objetivo:** reducir el riesgo de que alguien acceda a datos de clientes, a la auditoría o a las bitácoras sin necesidad ni autorización, o conserve privilegios que ya no necesita.
 
