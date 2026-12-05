@@ -20,7 +20,7 @@ Repositorio con los laboratorios de la **Unidad III — BITACORA Y AUDITORIA DE 
 |---|---|---|---|---|
 | 1 | LAB-01 | Bitácoras y auditoría del dato en PostgreSQL | [`unidad-03/LAB-01`](unidad-03/LAB-01) | Entregado |
 | 2 | LAB-02 | Trazabilidad en MongoDB Community | [`unidad-03/LAB-02`](unidad-03/LAB-02) | Entregado |
-| 3 | LAB-03 | Políticas prácticas, gobierno de datos y evidencias | [`unidad-03/LAB-03`](unidad-03/LAB-01) | Entregado |
+| 3 | LAB-03 | Políticas prácticas, gobierno de datos y evidencias | [`unidad-03/LAB-03`](unidad-03/LAB-03) | Entregado |
 
 
 
